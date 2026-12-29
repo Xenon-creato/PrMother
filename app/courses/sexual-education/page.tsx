@@ -168,10 +168,10 @@ export default function SexualEducationPage() {
                 key={topic}
                 className={`fade-up stagger-${(index % 3) + 1} rounded-[1.75rem] border border-white/70 bg-white/60 p-6 text-center shadow-[0_18px_60px_-36px_rgba(42,33,28,0.35)] backdrop-blur transition duration-500 hover:-translate-y-1 hover:shadow-[0_24px_70px_-34px_rgba(42,33,28,0.45)] md:p-7`}
               >
-                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-[#ccb095] bg-[#f8f1ea] text-lg font-medium text-[#7a5b43]">
+                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full border border-[#ccb095] bg-[#f8f1ea] text-xl font-medium text-[#3b2418]">
                   {index + 1}
                 </div>
-                <p className="mt-5 text-base leading-8 text-[#43362c]">
+                <p className="mt-5 text-lg leading-relaxed text-[#3b2418] md:text-xl">
                   {topic}
                 </p>
               </article>
