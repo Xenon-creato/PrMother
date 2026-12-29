@@ -174,6 +174,11 @@ export default function SexualEducationPage() {
                 <p className="mt-5 text-lg leading-relaxed text-[#3b2418] md:text-xl">
                   {topic}
                 </p>
+                {topic === "Закоханість, любов, шлюб" && (
+                  <div aria-hidden="true" className="mt-4 text-2xl">
+                    💛 🌸 😊 ✨ 🦋
+                  </div>
+                )}
               </article>
             ))}
           </div>
